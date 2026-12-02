@@ -51,7 +51,7 @@ The FAC searches for all of the UEIs or EINS you enter; the system will ignore a
 
 We support search of ALNs, agency numbers, and program numbers. Your list can contain a mix of them.
 
-Seperate each by commas or newlines.
+Separate each by commas or newlines.
 
 > **Example**: If you enter `93`, the system will return all submissions that contained a federal award from agency number 93 (HHS).
 
