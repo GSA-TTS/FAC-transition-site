@@ -1,5 +1,6 @@
 # Read all CSVs in the working directory.
-# Covert them to JSON, and save them to the working directory.
+# Convert them to JSON, and save them to the working directory.
+# For `sed -i -e` on MacOS: a backup for each JSON file is created as "*.json-e".
 for csvf in `ls *.csv`; do
     echo Converting $csvf
     base="${csvf%.csv}"
@@ -12,4 +13,4 @@ for csvf in `ls *.csv`; do
     sed -i -e 's/)//g' ./$base.json
 done
 
-cat cognizant_agency_contacts_20250806.json | jq "." > cognizant_agency_contacts.json
+cat cognizant_agency_contacts_20261210.json | jq "." > cognizant_agency_contacts.json
