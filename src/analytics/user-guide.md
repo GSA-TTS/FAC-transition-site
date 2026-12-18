@@ -2,6 +2,7 @@
 layout: home.njk
 title: FAC Analytics User Guide
 sidenav: true
+sidenav_group: metabase-user-guide
 sticky_sidenav: true
 subnav:
   - text: Overview
