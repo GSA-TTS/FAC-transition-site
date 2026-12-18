@@ -15,9 +15,9 @@ eleventyComputed:
 <p>Find your cognizant agency below.</p>
 
 
-
-<div class="" tabindex="0">
-  <table class="usa-table usa-table--compact usa-table--striped usa-table--sticky-header width-full">
+{# Sticky header is not compatible with the scrollable table. To maintain width, we've gone scrollable. #}
+<div class="usa-table-container--scrollable" tabindex="0">
+  <table class="usa-table usa-table--compact usa-table--striped">
     <thead>
       <tr>
         <th scope="col">Agency</th>

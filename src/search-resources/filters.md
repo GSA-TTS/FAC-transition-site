@@ -49,11 +49,13 @@ The FAC searches for all of the UEIs or EINS you enter; the system will ignore a
 
 ## <a name=assistance-listing-number-alncfda></a>Assistance Listing Number (ALN/CFDA)
 
-We support search of both agency ALNs and ALNs plus program numbers. Your list can contain a mix of both, or you can search for just one or the other.
+We support search of ALNs, agency numbers, and program numbers. Your list can contain a mix of them.
 
-Enter one number per line.
+Separate each by commas or newlines.
 
 > **Example**: If you enter `93`, the system will return all submissions that contained a federal award from agency number 93 (HHS).
+
+> **Example**: If you enter the program number `778`, the system will return all audits that contained a federal award issued from program 778 (Medical Assistance Program).
 
 > **Example**: If you enter the ALN plus program number `93.778`, the system will return all audits that contained a federal award issued from agency 93 (HHS), program 778 (Medical Assistance Program).
 
